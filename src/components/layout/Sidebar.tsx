@@ -40,14 +40,11 @@ export default function Sidebar({ open, onClose }: SidebarProps) {
         )}
       >
         {/* Logo */}
-        <div className="flex items-center justify-between px-6 py-5 border-b border-gray-200 dark:border-gray-700">
+        <div className="flex items-center justify-between px-6 py-4 border-b border-gray-200 dark:border-gray-700">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center">
-              <span className="text-white font-bold text-sm">F</span>
-            </div>
-            <span className="font-semibold text-gray-900 dark:text-white text-lg">
+            <h1 className="text-2xl font-semibold text-gray-900 dark:text-white">
               Financify
-            </span>
+            </h1>
           </div>
           <button
             onClick={onClose}
@@ -82,9 +79,6 @@ export default function Sidebar({ open, onClose }: SidebarProps) {
 
         {/* Footer */}
         <div className="px-6 py-4 border-t border-gray-200 dark:border-gray-700">
-          <p className="text-xs text-gray-400 dark:text-gray-500">
-            Finance Dashboard v1.0
-          </p>
         </div>
       </aside>
     </>

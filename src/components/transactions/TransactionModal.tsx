@@ -147,7 +147,7 @@ export default function TransactionModal({
           <div className="grid grid-cols-2 gap-3">
             <div>
               <label className="block text-xs font-medium text-gray-600 dark:text-gray-400 mb-1">
-                Amount ($)
+                Amount (₹)
               </label>
               <input
                 type="number"

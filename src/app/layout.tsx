@@ -12,7 +12,7 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "FinanceIQ — Finance Dashboard",
+  title: "Financify",
   description: "Track and understand your financial activity",
 };
 

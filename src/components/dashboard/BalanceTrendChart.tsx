@@ -60,7 +60,7 @@ export default function BalanceTrendChart({ data }: BalanceTrendChartProps) {
             tick={{ fontSize: 12, fill: "#9ca3af" }}
             axisLine={false}
             tickLine={false}
-            tickFormatter={(v) => `$${(v / 1000).toFixed(0)}k`}
+            tickFormatter={(v) => `₹${(v / 1000).toFixed(0)}k`}
             width={50}
           />
           <Tooltip
