@@ -273,7 +273,7 @@ export default function InsightsPage() {
               tick={{ fontSize: 12, fill: "#9ca3af" }}
               axisLine={false}
               tickLine={false}
-              tickFormatter={(v) => `$${(v / 1000).toFixed(0)}k`}
+              tickFormatter={(v) => `₹${(v / 1000).toFixed(0)}k`}
               width={50}
             />
             <Tooltip
@@ -323,19 +323,19 @@ export default function InsightsPage() {
                       className="w-2.5 h-2.5 rounded-full"
                       style={{
                         backgroundColor:
-                          CATEGORY_COLORS[item.category] ?? "#94a3b8",
+                          CATEGORY_COLORS[item?.category] ?? "#94a3b8",
                       }}
                     />
                     <span className="text-gray-700 dark:text-gray-200 font-medium">
-                      {item.category}
+                      {item?.category}
                     </span>
                   </div>
                   <div className="flex items-center gap-4">
                     <span className="text-gray-500 dark:text-gray-400 text-xs">
-                      {item.percentage}%
+                      {item?.percentage}%
                     </span>
-                    <span className="text-gray-800 dark:text-gray-100 font-semibold min-w-[80px] text-right">
-                      {formatCurrency(item.amount)}
+                    <span className="text-gray-800 dark:text-gray-100 font-semibold min-w-20 text-right">
+                      {formatCurrency(item?.amount)}
                     </span>
                   </div>
                 </div>
@@ -343,9 +343,9 @@ export default function InsightsPage() {
                   <div
                     className="h-full rounded-full transition-all duration-500"
                     style={{
-                      width: `${item.percentage}%`,
+                      width: `${item?.percentage}%`,
                       backgroundColor:
-                        CATEGORY_COLORS[item.category] ?? "#94a3b8",
+                        CATEGORY_COLORS[item?.category] ?? "#94a3b8",
                     }}
                   />
                 </div>
@@ -368,10 +368,10 @@ export default function InsightsPage() {
             <li className="flex items-start gap-3 p-3 rounded-lg bg-orange-50 dark:bg-orange-900/20 border border-orange-100 dark:border-orange-800/30">
               <span className="text-orange-500 mt-0.5 text-lg">🔸</span>
               <p className="text-sm text-gray-700 dark:text-gray-200">
-                <strong>{topCategory.category}</strong> is your highest spending
+                <strong>{topCategory?.category}</strong> is your highest spending
                 category at{" "}
-                <strong>{formatCurrency(topCategory.amount)}</strong> (
-                {topCategory.percentage}% of total expenses).
+                <strong>{formatCurrency(topCategory?.amount)}</strong> (
+                {topCategory?.percentage}% of total expenses).
               </p>
             </li>
           )}

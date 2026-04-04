@@ -1,6 +1,6 @@
-# FinanceIQ — Finance Dashboard
+# Financeify - Finance Dashboard
 
-A clean, interactive finance dashboard built with **Next.js 16**, **React 19**, **Tailwind CSS v4**, **Recharts**, and **Zustand**.
+A clean, interactive finance dashboard built with **Next.js**, **React 19**, **Tailwind CSS v4**, **Recharts**, and **Zustand**.
 
 ---
 

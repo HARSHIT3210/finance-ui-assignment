@@ -66,11 +66,11 @@ export default function TransactionsPage() {
   }
 
   const hasActiveFilters =
-    filters.search ||
-    filters.type !== "all" ||
-    filters.category !== "all" ||
-    filters.dateFrom ||
-    filters.dateTo;
+    filters?.search ||
+    filters?.type !== "all" ||
+    filters?.category !== "all" ||
+    filters?.dateFrom ||
+    filters?.dateTo;
 
   return (
     <div className="space-y-5">
@@ -81,7 +81,7 @@ export default function TransactionsPage() {
             Transactions
           </h1>
           <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
-            {transactions.length} transaction{transactions.length !== 1 ? "s" : ""}
+            {transactions?.length} transaction{transactions?.length !== 1 ? "s" : ""}
             {hasActiveFilters ? " (filtered)" : ""}
           </p>
         </div>
