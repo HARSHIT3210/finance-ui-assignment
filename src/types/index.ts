@@ -25,7 +25,6 @@ export interface Transaction {
 }
 
 export type Role = "admin" | "viewer";
-
 export type SortField = "date" | "amount" | "category";
 export type SortOrder = "asc" | "desc";
 

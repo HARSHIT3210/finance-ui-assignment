@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import { Geist, Figtree } from "next/font/google";
 import "./globals.css";
 import AppShell from "@/components/layout/AppShell";
+import { cn } from "@/lib/utils";
+
+const figtree = Figtree({subsets:['latin'],variable:'--font-sans'});
 
 const geist = Geist({
   variable: "--font-geist-sans",
@@ -19,7 +22,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geist.variable} h-full`}>
+    <html lang="en" className={cn("h-full", geist.variable, "font-sans", figtree.variable)}>
       <body className="h-full antialiased">
         <AppShell>{children}</AppShell>
       </body>
